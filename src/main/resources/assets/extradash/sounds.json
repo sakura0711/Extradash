@@ -1,0 +1,8 @@
+{
+    "dodge": {
+        "subtitle": "extradash.subtitle.dash",
+        "sounds": [
+            "extradash:dodge"
+        ]
+    }
+}
